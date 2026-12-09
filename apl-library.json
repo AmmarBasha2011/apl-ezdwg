@@ -1,20 +1,20 @@
 {
-  "name": "ezdwg",
-  "package": "ezdwg",
-  "version": "1.0.0",
-  "title": "مكتبة ezdwg — مكتبة ezdwg للغة APL للغة APL",
-  "description": "مكتبة ezdwg للغة APL. كلمات عربية للغة APL تلف حزمة ezdwg.",
-  "entry": "ezdwg_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ezdwg"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ezdwg"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ezdwg"
+ "name": "ezdwg",
+ "package": "ezdwg",
+ "version": "1.0.0",
+ "title": "مكتبة ezdwg للغة APL",
+ "description": "مكتبة ezdwg للغة APL. كلمات عربية للغة APL تلف حزمة ezdwg.",
+ "entry": "ezdwg_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ezdwg"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ezdwg"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ezdwg"
 }
