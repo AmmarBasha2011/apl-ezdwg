@@ -3,7 +3,7 @@
  "package": "ezdwg",
  "version": "1.0.0",
  "title": "مكتبة ezdwg للغة APL",
- "description": "مكتبة ezdwg للغة APL. كلمات عربية للغة APL تلف حزمة ezdwg.",
+ "description": "قراءة ملفات DWG الهندسية وكتابتها بأسماء عربية: الرسم البياني ورؤوس الكتل.",
  "entry": "ezdwg_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
